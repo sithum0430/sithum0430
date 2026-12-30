@@ -58,4 +58,4 @@ In our team of four, I worked on presence detection, the mirror interface, the A
 
 </details>
 
-**Tools:** Python, C, C++, Java, JavaScript, Flutter, Raspberry Pi, ESP32, Git
+**Tools:** C, C++, Verilog, Python, Java, JavaScript, Raspberry Pi, ESP32, Git
