@@ -1,7 +1,5 @@
 <picture><img src="assets/chip.svg" width="100%" alt="Sithum Perera, Computer Engineering, University of Peradeniya. A chip with blocks for CPU core, compiler, scheduler, edge AI and smart mirror."></picture>
 
-**Looking for an internship, April to October 2027.** Research or industry, onsite or remote, in operating systems, computer architecture, embedded systems or edge AI. Write to me at [e21287@eng.pdn.ac.lk](mailto:e21287@eng.pdn.ac.lk).
-
 ### Click a block to open it
 
 <details>
@@ -61,5 +59,3 @@ In our team of four, I worked on presence detection, the mirror interface, the A
 </details>
 
 **Tools:** Python, C, C++, Java, JavaScript, Flutter, Raspberry Pi, ESP32, Git
-
-Away from the keyboard, I captain the university hockey team, play violin and tabla, and have published two books of Sinhala poetry.
